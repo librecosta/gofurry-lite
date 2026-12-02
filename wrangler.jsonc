@@ -17,5 +17,6 @@
       "!/.well-known/security.txt"
     ]
   },
+  "previews": {},
   "observability": { "enabled": true, "traces": { "enabled": true } }
 }
