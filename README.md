@@ -31,6 +31,13 @@ pnpm check:worker
 
 Windows 已安装 Microsoft Edge 时可用 `PLAYWRIGHT_CHANNEL=msedge` 指定浏览器。运行浏览器测试前先完成构建，并释放 8787 端口。
 
+## 开发与发布
+
+- `develop` 用于日常开发、功能实现和修复，直接在该分支提交。
+- `pre-master` 用于预发布验收，通过以 `develop` 为来源的 PR 更新。
+- `master` 用于正式发布，通过以 `pre-master` 为来源的 PR 更新。
+- 发布 PR 须遵守仓库配置的 CI 和审核要求。功能和修复都在 `develop` 完成，禁止创建临时功能分支或修复分支。
+
 - [静态发布与迁移](docs/v1-static-publication.md)
 - [主分类批准范围](docs/l1-c2-c-classification-approval.md)
 - [历史来源与许可](docs/third-party-notices.md)
