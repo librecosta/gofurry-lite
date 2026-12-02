@@ -4,9 +4,8 @@
 
 ## 启用和停用
 
-- 在 Cloudflare 控制台打开 **Workers & Pages → gofurry-lite → Settings → Build → Build variables and secrets**。确认投放后，在生产构建变量中添加 `GOFURRY_ADMAVEN_ENABLED`，值填 `true`，然后从已验收的生产分支重新构建并部署。预发布可独立设置自己的构建变量。 [Cloudflare Workers Builds 配置](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/#build-variables-and-secrets)
+- 在 Cloudflare 控制台打开 **Workers & Pages → gofurry-lite → Settings → Build → Build variables and secrets**。确认投放后，在生产构建变量中添加 `GOFURRY_ADMAVEN_ENABLED`，值填 `true`，然后从已验收的 `main` 重新构建并部署。预览可独立设置自己的构建变量。 [Cloudflare Workers Builds 配置](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/#build-variables-and-secrets)
 - 停用时删除变量或设为 `false`，然后重新构建并部署。广告开关由构建产物决定，Worker 运行时变量不会更新 HTML。
-- 当前 Cloudflare 的生产 Git 连接指向 `main`。采用 `master` 作为生产分支时，维护者需在同一 Build 面板更新生产分支绑定，再触发生产构建。
 
 ## 验证结果
 

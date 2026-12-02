@@ -33,10 +33,8 @@ Windows 已安装 Microsoft Edge 时可用 `PLAYWRIGHT_CHANNEL=msedge` 指定浏
 
 ## 开发与发布
 
-- `develop` 用于日常开发、功能实现和修复，直接在该分支提交。
-- `pre-master` 用于预发布验收，通过以 `develop` 为来源的 PR 更新。
-- `master` 用于正式发布，通过以 `pre-master` 为来源的 PR 更新。
-- 发布 PR 须遵守仓库配置的 CI 和审核要求。功能和修复都在 `develop` 完成，禁止创建临时功能分支或修复分支。
+- `dev` 用于日常开发、功能实现和修复。
+- `main` 用于正式发布，通过 `dev` 发起 PR。发布 PR 须遵守仓库配置的 CI 和审核要求。
 
 - [静态发布与迁移](docs/v1-static-publication.md)
 - [主分类批准范围](docs/l1-c2-c-classification-approval.md)
