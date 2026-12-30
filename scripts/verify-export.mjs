@@ -197,7 +197,7 @@ async function walk(directory) {
     }
     if (/\.(?:html|json|txt|js|xml)$/i.test(relative)) {
       const data = await readFile(path, 'utf8')
-      assert(!/(?:postgres(?:ql)?|redis):\/\/[^\s<]*:[^\s<]*@|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|postgresql:\/\/[a-z0-9_]+:\S+@/i.test(data), relative)
+      assert(!/(?:postgres(?:ql)?|rediss?|valkeys?):\/\/[^\s<]*:[^\s<]*@|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|postgresql:\/\/[a-z0-9_]+:\S+@/i.test(data), relative)
       if (!relative.startsWith('indexes/extended/')) {
         assert(!/"rating"\s*:\s*"nsfw"/.test(data.replace(/\\"/g, '"')), relative)
         assert(!restrictedText.test(decode(data)), `Restricted description or trailer in ${relative}`)
